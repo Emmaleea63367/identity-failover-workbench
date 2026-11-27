@@ -1,0 +1,71 @@
+[
+  {
+    "at": 0,
+    "seen": 0,
+    "kind": "position",
+    "record": {
+      "tenant": "h1",
+      "through": 9,
+      "observed": 0,
+      "lease_until": 60
+    },
+    "cursor": 1
+  },
+  {
+    "at": 0,
+    "seen": 0,
+    "kind": "position",
+    "record": {
+      "tenant": "h2",
+      "through": 5,
+      "observed": 0,
+      "lease_until": 60
+    },
+    "cursor": 2
+  },
+  {
+    "at": 16,
+    "seen": 16,
+    "kind": "unavailable",
+    "record": {
+      "tenant": "h1"
+    },
+    "cursor": 3
+  },
+  {
+    "at": 18,
+    "seen": 18,
+    "kind": "position",
+    "record": {
+      "tenant": "h2",
+      "through": 6,
+      "observed": 18,
+      "lease_until": 68
+    },
+    "cursor": 4
+  },
+  {
+    "at": 14,
+    "seen": 29,
+    "kind": "disabled",
+    "record": {
+      "tenant": "h1",
+      "person": "p7",
+      "effective": 14,
+      "position": 10
+    },
+    "cursor": 5
+  },
+  {
+    "at": 35,
+    "seen": 35,
+    "kind": "position",
+    "record": {
+      "tenant": "h1",
+      "through": 10,
+      "observed": 34,
+      "lease_until": 70
+    },
+    "cursor": 6
+  }
+]

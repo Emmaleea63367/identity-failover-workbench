@@ -1,0 +1,102 @@
+[
+  {
+    "at": 0,
+    "seen": 0,
+    "kind": "controller",
+    "record": {
+      "tenant": "h1",
+      "site": "primary",
+      "epoch": "p1",
+      "minimum_cursor": 9
+    },
+    "cursor": 1
+  },
+  {
+    "at": 0,
+    "seen": 0,
+    "kind": "controller",
+    "record": {
+      "tenant": "h2",
+      "site": "primary",
+      "epoch": "p2",
+      "minimum_cursor": 5
+    },
+    "cursor": 2
+  },
+  {
+    "at": 5,
+    "seen": 5,
+    "kind": "session",
+    "record": {
+      "tenant": "h1",
+      "site": "primary",
+      "epoch": "p1",
+      "session": "ss-7",
+      "person": "p7",
+      "expires": 65
+    },
+    "cursor": 3
+  },
+  {
+    "at": 5,
+    "seen": 5,
+    "kind": "session",
+    "record": {
+      "tenant": "h2",
+      "site": "primary",
+      "epoch": "p2",
+      "session": "ss-8",
+      "person": "p7",
+      "expires": 65
+    },
+    "cursor": 4
+  },
+  {
+    "at": 15,
+    "seen": 15,
+    "kind": "disconnect",
+    "record": {
+      "site": "primary",
+      "tenant": "h1"
+    },
+    "cursor": 5
+  },
+  {
+    "at": 18,
+    "seen": 18,
+    "kind": "controller",
+    "record": {
+      "tenant": "h1",
+      "site": "backup",
+      "epoch": "b1",
+      "minimum_cursor": 10
+    },
+    "cursor": 6
+  },
+  {
+    "at": 37,
+    "seen": 37,
+    "kind": "session",
+    "record": {
+      "tenant": "h1",
+      "site": "backup",
+      "epoch": "b1",
+      "session": "ss-9",
+      "person": "p8",
+      "expires": 80
+    },
+    "cursor": 7
+  },
+  {
+    "at": 45,
+    "seen": 45,
+    "kind": "controller",
+    "record": {
+      "tenant": "h1",
+      "site": "primary",
+      "epoch": "p3",
+      "minimum_cursor": 10
+    },
+    "cursor": 8
+  }
+]

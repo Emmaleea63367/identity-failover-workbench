@@ -1,0 +1,45 @@
+[
+  {
+    "at": 0,
+    "seen": 0,
+    "kind": "catalogue",
+    "record": {
+      "resource": "home",
+      "kind": "public"
+    },
+    "cursor": 1
+  },
+  {
+    "at": 0,
+    "seen": 0,
+    "kind": "catalogue",
+    "record": {
+      "resource": "draft-x",
+      "tenant": "h1",
+      "kind": "project-read"
+    },
+    "cursor": 2
+  },
+  {
+    "at": 0,
+    "seen": 0,
+    "kind": "catalogue",
+    "record": {
+      "resource": "draft-y",
+      "tenant": "h2",
+      "kind": "project-read"
+    },
+    "cursor": 3
+  },
+  {
+    "at": 0,
+    "seen": 0,
+    "kind": "catalogue",
+    "record": {
+      "resource": "share-x",
+      "tenant": "h1",
+      "kind": "grant"
+    },
+    "cursor": 4
+  }
+]
